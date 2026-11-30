@@ -176,7 +176,7 @@ function bento() {
   return `<div class="bento">
     <a class="tile hero-tile reveal" href="#/flashcards"><div class="tile-top"><span class="mono">Mémoriser</span><span class="count">${nCards}</span></div><div><h3>Flashcards</h3><p>Retourne la carte, dis si tu savais. Les cartes ratées reviennent.</p></div><span class="deco">?</span></a>
     <a class="tile ink reveal" href="#/quiz"><div class="tile-top"><span class="mono">Vérifier</span><span class="count">${nQuiz}</span></div><div><h3>Quiz</h3><p>QCM avec correction expliquée, par chapitre.</p></div><span class="deco">✓</span></a>
-    <a class="tile reveal" href="#/methode"><div class="tile-top"><span class="mono">Rédiger</span><span class="count">5</span></div><div><h3>Méthode</h3><p>ADREC, problématisation, explication de texte.</p></div><span class="deco">A</span></a>
+    <a class="tile reveal" href="#/methode"><div class="tile-top"><span class="mono">Rédiger</span><span class="count">${P.methode.sections.length}</span></div><div><h3>Méthode</h3><p>Dissertation et explication de texte, étape par étape.</p></div><span class="deco">A</span></a>
     <a class="tile reveal" href="#/citations"><div class="tile-top"><span class="mono">Citer</span><span class="count">${nCit}</span></div><div><h3>Citations</h3><p>Avec un mode test : retrouve l’auteur.</p></div><span class="deco">«</span></a>
     <a class="tile reveal" href="#/auteurs"><div class="tile-top"><span class="mono">Référencer</span><span class="count">${P.auteurs.length}</span></div><div><h3>Auteurs</h3><p>Qui dit quoi, dans quelle œuvre.</p></div><span class="deco">Δ</span></a>
     <a class="tile reveal" href="#/reperes"><div class="tile-top"><span class="mono">Distinguer</span><span class="count">${P.reperes.length}</span></div><div><h3>Repères</h3><p>Légal / légitime, persuader / convaincre…</p></div><span class="deco">/</span></a>
@@ -193,7 +193,7 @@ const foot = () => `<footer class="foot"><div class="wrap">
 pages.cours = () => `
   <header class="tool-head wrap"><span class="mono muted">Le cours</span><h1 class="display">Tous les <em>chapitres</em></h1><p class="lead">Chaque chapitre : l’essentiel en 30 secondes, le cours complet, une fiche express, puis flashcards et quiz.</p></header>
   <section class="wrap">${chapList()}</section>
-  <section class="block wrap"><a class="chap-row reveal" href="#/methode" style="--c:var(--ink)"><span class="chap-n">✦</span><div><span class="lbl muted mono">Boîte à outils</span><h3>La <em>méthode</em> du bac</h3><p class="muted">ADREC, tableau argumentatif, problématisation, explication de texte.</p></div><div></div><span class="chap-arrow">→</span></a></section>
+  <section class="block wrap"><a class="chap-row reveal" href="#/methode" style="--c:var(--ink)"><span class="chap-n">✦</span><div><span class="lbl muted mono">Boîte à outils</span><h3>La <em>méthode</em> du bac</h3><p class="muted">La dissertation et l’explication de texte, étape par étape.</p></div><div></div><span class="chap-arrow">→</span></a></section>
   ${foot()}`;
 
 /* ---------- CHAPITRE (et méthode) ---------- */
@@ -304,14 +304,22 @@ pages.chapitre.init = (id, sec) => {
   }));
 
   // surlignage de la partie en cours
+  // Sur téléphone, le sommaire est une barre de pastilles horizontale : on ne fait défiler
+  // QUE cette barre. (scrollIntoView faisait aussi défiler la page et coupait le scroll
+  // du doigt à chaque changement de partie.)
   const links = $$('.toc a');
+  const tocList = $('.toc ol');
+  const centerPill = l => {
+    // positions calculées depuis la mise en page (pas depuis l'écran) : justes même pendant une animation
+    tocList.scrollTo({ left: (l.offsetLeft - tocList.offsetLeft) - (tocList.clientWidth - l.offsetWidth) / 2, behavior: 'smooth' });
+  };
   const io = new IntersectionObserver(entries => {
     entries.forEach(en => {
       if (!en.isIntersecting) return;
       links.forEach(l => {
         const on = l.dataset.sec === en.target.dataset.sec;
         l.classList.toggle('on', on);
-        if (on && innerWidth <= 960) l.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' });
+        if (on && innerWidth <= 960 && tocList) centerPill(l);
       });
     });
   }, { rootMargin: '-35% 0px -60% 0px' });

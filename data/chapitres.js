@@ -232,6 +232,38 @@ PHILO.chapitres = [
       ]
     },
     {
+      id: `pas-soi-meme`,
+      partie: `Le sujet du chapitre`,
+      titre: `Analyser un autre sujet : « Peut-on ne pas être soi-même ? »`,
+      resume: `Le même travail d’analyse, sur un sujet voisin distribué en cours.`,
+      blocs: [
+        { h: `Analyse des termes` },
+        { cards: [
+          { k: `« Peut-on »`, v: `Capacité, possibilité, autorisation. <b>On</b> : pronom impersonnel, concerne tout homme.` },
+          { k: `« Ne pas être soi-même »`, v: `Avoir une attitude affectée, en écart avec nos attitudes habituelles, mener une existence <b>inauthentique</b> ; perdre le contrôle de soi, le « coup de folie » ; ne plus se reconnaître.` }
+        ]},
+        { h: `Les présupposés` },
+        { ul: [
+          `Il existe un « soi-même », une identité personnelle.`,
+          `Si l’on se demande si l’on peut ne pas être soi-même, c’est que l’on présuppose que l’on <b>est</b> soi-même. Mais la question laisse entendre que l’on n’est <b>pas toujours pleinement</b> soi-même.`,
+          `Il n’est pas exclu d’emblée que l’on puisse ne pas être soi-même, partiellement ou entièrement.`,
+          `Il n’est pas exclu d’emblée que l’on ne puisse pas ne pas être soi-même : on serait toujours soi-même, même quand on ne se reconnaît plus.`,
+          `Sur le plan de l’autorisation sociale : on présuppose qu’être soi-même est souhaitable, voire un idéal.`
+        ]},
+        { h: `Le tableau des arguments` },
+        { table: {
+          head: [`On peut ne pas être soi-même`, `On ne peut pas ne pas être soi-même (on est toujours soi-même)`],
+          rows: [
+            [`L’expression signifie la perte de contrôle de soi : l’expérience de l’étrangeté en soi, l’<b>inconscient psychique</b>. Sur le plan juridique, le « coup de folie » est une rupture au sein de l’identité.`, `Chacun est unique, singulier : on est soi et pas quelqu’un d’autre (un code génétique propre, une histoire singulière). Et le <b>sujet substantiel</b> : la certitude d’exister en tant que je pense (le saut substantialiste).`],
+            [`Le moi est un <b>faisceau de perceptions</b> et non une identité substantielle stable (Hume) : il évolue, l’identité est faite de changements permanents.`, `La souffrance des individus qui ne correspondent pas aux normes montre l’impossibilité d’être autre que soi.`],
+            [`Les sociétés traditionnelles attendent le conformisme au détriment des singularités : on est autorisé, et même sommé, de ne pas être soi-même.`, `L’homme est ce qu’il se fait (<b>Sartre</b>) : chacun choisit ses actions, donc se choisit toujours. Ne pas être soi-même n’est jamais une excuse, c’est un témoignage de <b>mauvaise foi</b>. On n’est pas autorisé à ne pas être soi-même.`]
+          ]
+        }},
+        { p: `<b>Enjeu existentiel</b> : la liberté. Pouvons-nous choisir qui nous voulons être, ou sommes-nous déterminés par notre personnalité et notre passé ?<br><b>Enjeu politique et moral</b> : la place des singularités dans une démocratie, et la question du bonheur.` },
+        { key: `<b>Reformulations problématisées</b> (copies d’élèves) : Peut-on vraiment ne pas être soi-même, ou reste-t-on toujours soi-même, même quand on change de comportement pour plaire aux autres ? · Peut-on échapper à sa propre identité, ou tout acte par lequel on cherche à se nier ne fait-il que révéler une nouvelle facette de ce que nous sommes ? · Sommes-nous libres de ne pas être nous-mêmes, ou sommes-nous condamnés à l’être malgré tout ?` }
+      ]
+    },
+    {
       id: `definir`,
       partie: `I · La conscience me fait connaître`,
       titre: `Qu’est-ce que la conscience ?`,
@@ -785,7 +817,7 @@ PHILO.chapitres = [
     `<b>Descartes</b> : le libre arbitre est réel, la volonté est infinie. Plus bas degré : l’indifférence ; plus haut : la <b>liberté éclairée</b>.`,
     `<b>Spinoza</b> : le libre arbitre est une illusion (la pierre consciente). Être libre, c’est <b>comprendre les causes</b> qui nous déterminent.`,
     `<b>Sartre</b> : l’existence précède l’essence. L’homme est <b>condamné à être libre</b>, sans excuse.`,
-    `<b>Platon, Épicure, Kant</b> : la liberté n’est pas la licence ; elle passe par la maîtrise des désirs ou par la loi morale.`
+    `<b>Platon, Épicure</b> : la liberté n’est pas la licence, elle passe par la maîtrise des désirs. <b>Kant</b> : le libre arbitre est indémontrable mais c’est un <b>postulat</b> de la morale. <b>Freud, Marx, Bourdieu</b> : des déterminismes nous échappent ; les comprendre, c’est conquérir une autonomie.`
   ],
   sections: [
     {
@@ -822,7 +854,9 @@ PHILO.chapitres = [
         { key: `L’homme n’est pas « <b>un empire dans un empire</b> » : il est une partie de la nature, soumise au déterminisme universel.` },
         { h: `La voie de la libération` },
         { def: `Libre nécessité`, d: `Est libre ce qui existe et agit par la <b>seule nécessité de sa nature</b>, sans contrainte extérieure. Seul Dieu, c’est-à-dire la Nature (<i>Deus sive Natura</i>), est absolument libre.` },
-        { p: `Pour l’homme, se libérer ne veut pas dire briser les lois naturelles, mais <b>comprendre rationnellement les causes</b> qui le déterminent. En remplaçant les idées inadéquates (passions) par des idées adéquates (connaissance des causes), il augmente sa puissance d’agir et de penser (<i>conatus</i>) et passe de la tristesse de la servitude à la <b>joie</b> de la béatitude.` }
+        { p: `Pour l’homme, se libérer ne veut pas dire briser les lois naturelles, mais <b>comprendre rationnellement les causes</b> qui le déterminent. En remplaçant les idées inadéquates (passions) par des idées adéquates (connaissance des causes), il augmente sa puissance d’agir et de penser (<i>conatus</i>) et passe de la tristesse de la servitude à la <b>joie</b> de la béatitude.` },
+        { key: `La liberté est donc l’<b>activité rationnelle</b>, qui s’accompagne toujours d’une augmentation de notre puissance d’être, d’agir et de penser. La liberté n’est pas dans la libre volonté.` },
+        { q: `Il n’y a dans l’âme aucune volonté absolue ou libre.`, src: `Spinoza, <i>Éthique</i>, II, proposition 48` }
       ]
     },
     {
@@ -854,8 +888,8 @@ PHILO.chapitres = [
     },
     {
       id: `autres`,
-      titre: `Platon, Épicure, Kant : d’autres regards`,
-      resume: `Être libre, ce n’est pas faire tout ce qu’on veut : c’est maîtriser ses désirs ou obéir à la loi morale.`,
+      titre: `Platon, Épicure : la liberté n’est pas la licence`,
+      resume: `Être libre, ce n’est pas faire tout ce qu’on veut : c’est maîtriser ses désirs.`,
       blocs: [
         { h: `Platon, Gorgias : la réfutation de Calliclès` },
         { p: `Le sophiste <b>Calliclès</b> défend la liberté comme <b>licence</b> : donner le plus grand cours possible à ses passions. Socrate répond que celui qui multiplie ses désirs est comme un <b>tonneau percé</b> qu’on ne peut jamais remplir : il n’est pas libre, mais esclave de ses manques.` },
@@ -872,14 +906,78 @@ PHILO.chapitres = [
         { cards: [
           { k: `Aponie`, v: `L’absence de douleur dans le corps.` },
           { k: `Ataraxie`, v: `L’absence de trouble dans l’âme.` }
-        ]},
-        { h: `Kant : Critique de la raison pure, Critique de la raison pratique` },
+        ]}
+      ]
+    },
+    {
+      id: `determinismes`,
+      titre: `Les déterminismes : Freud, Marx, Bourdieu`,
+      resume: `Nos choix semblent libres, mais des causes qui nous échappent les influencent.`,
+      blocs: [
+        { def: `Déterminisme`, d: `La thèse selon laquelle tout événement, y compris les actions humaines, résulte de <b>causes antérieures</b> qui le produisent nécessairement ou l’expliquent.` },
+        { def: `Liberté`, d: `La capacité de choisir et d’agir <b>par soi-même</b>, sans être entièrement soumis à des contraintes extérieures ou intérieures.` },
+        { p: `L’homme a souvent le sentiment d’être libre. Pourtant, ses choix semblent influencés par son éducation, son milieu social, ses désirs, son inconscient ou les circonstances. Pour ébranler ce sentiment, on peut invoquer l’<b>expérience du psychologue Libet</b>, ou l’expérience intérieure d’une force qui nous pousse malgré nous.` },
         { cards: [
-          { k: `Raison théorique`, v: `Elle étudie les phénomènes naturels, soumis au déterminisme causal dans l’espace et le temps. Dans la nature, le libre arbitre est <b>indémontrable</b>.` },
-          { k: `Raison pratique`, v: `Dès qu’il s’agit d’agir moralement, le libre arbitre s’impose comme un <b>postulat</b> indispensable.` }
+          { k: `Spinoza, Éthique`, v: `Les hommes se croient libres parce qu’ils ignorent les causes qui les déterminent : le garçon en colère, le peureux, l’alcoolique… et on pourrait ajouter le jaloux ou l’amoureux transi. L’homme n’est pas « un empire dans un empire ».` },
+          { k: `Freud, Métapsychologie`, v: `Des forces <b>inconscientes</b> influencent nos comportements. Les actes manqués, les lapsus et les rêves ne sont pas de simples accidents dépourvus de sens : ils révèlent des processus inconscients.` },
+          { k: `Marx`, v: `Le milieu social détermine la façon de penser des hommes.` },
+          { k: `Bourdieu, La Distinction (1979)`, v: `Le milieu social façonne nos dispositions et nos choix : c’est l’<b>habitus</b>.` }
         ]},
+        { q: `Ce n’est pas la conscience des hommes qui détermine leur être, c’est inversement leur être social qui détermine leur conscience.`, src: `Marx` },
+        { def: `Habitus`, d: `Chez Bourdieu, un ensemble de <b>dispositions durables</b>, incorporées au cours de la socialisation, qui orientent nos manières de penser, de sentir et d’agir. Il est acquis, durable et générateur.` },
+        { key: `Le déterminisme ne doit pas être confondu avec le <b>fatalisme</b> : il permet justement d’agir à partir de la compréhension des lois de la nature, car la compréhension devient une <b>nouvelle cause</b> qui change la donne. Ne faut-il pas alors redéfinir la liberté ?` }
+      ]
+    },
+    {
+      id: `kant`,
+      titre: `Les enjeux : Kant, la libération, le stoïcisme`,
+      resume: `Pourquoi soutenir une position plutôt qu’une autre, et quelle liberté reste-t-il si tout est déterminé ?`,
+      blocs: [
+        { h: `Au niveau de la connaissance : Kant` },
+        { p: `<b>Kant</b> (1724-1804), <i>Critique de la raison pure</i> (1781), <i>Critique de la raison pratique</i> (1788), <i>Critique de la faculté de juger</i> (1791). Penseur allemand, rationaliste et non empiriste, il examine les limites de l’usage légitime de la raison et répond à trois questions : que puis-je connaître ? que dois-je faire ? que m’est-il permis d’espérer ?` },
+        { key: `La liberté, au sens du libre arbitre, est un <b>postulat de la raison pratique</b>, et non une connaissance de la raison théorique.` },
+        { cards: [
+          { k: `Fonction théorique`, v: `Du grec <i>theoria</i>, contemplation : construire des connaissances. Elle étudie les phénomènes, soumis au déterminisme dans l’espace et le temps : dans la nature, le libre arbitre est <b>indémontrable</b>.` },
+          { k: `Fonction pratique`, v: `Du grec <i>praxis</i>, action : guider nos actions pour qu’elles soient bonnes moralement. Là, le libre arbitre s’impose comme un postulat indispensable.` }
+        ]},
+        { def: `Postulat`, d: `Une hypothèse <b>théoriquement indémontrable</b>, mais absolument nécessaire d’un point de vue pratique et moral.` },
+        { p: `Le libre arbitre, la capacité de faire des choix libres, est la <b>condition de possibilité de la loi morale</b>, qui m’ordonne catégoriquement : « tu dois ». Kant ajoute deux autres postulats : l’<b>immortalité de l’âme</b> (principe spirituel) et l’<b>existence de Dieu</b> (garant de la justice).` },
         { q: `Tu dois, donc tu peux.`, src: `Kant` },
-        { key: `La loi morale implique le pouvoir d’agir : le libre arbitre est la <b>condition de la responsabilité morale</b>.` }
+        { p: `Il est illégitime, pour la raison théorique, de prétendre connaître ces trois idées. Nous ne connaissons que les <b>phénomènes</b>, c’est-à-dire les choses telles qu’elles nous apparaissent dans les cadres <i>a priori</i> de notre sensibilité : l’espace et le temps. Impossible donc de connaître une spontanéité absolue de commencement (le libre arbitre : être une cause non causée), l’immortalité de l’âme et Dieu.` },
+        { key: `La loi morale implique le pouvoir d’agir : le libre arbitre est la <b>condition de la responsabilité morale</b>.` },
+        { h: `Au niveau de l’existence : quelle liberté si tout est déterminé ?` },
+        { ol: [
+          `<b>Connaître les causes pour se libérer progressivement</b> : Spinoza (l’idée imaginaire de libre arbitre est elle-même une cause), Freud et la psychologie, Marx, Durkheim, Bourdieu et la sociologie.`,
+          `<b>Le démon de Laplace</b> (1749-1827) : une expérience de pensée extrême, une intelligence qui connaîtrait toutes les causes et prévoirait tout l’avenir. Elle rapproche dangereusement le déterminisme du <b>fatalisme</b>.`,
+          `<b>En cas de fatalisme : la liberté intérieure du stoïcisme</b>. Épictète, <i>Manuel</i> : distinguer ce qui dépend de nous de ce qui n’en dépend pas, pour ne pas devenir esclave des événements extérieurs.`
+        ]}
+      ]
+    },
+    {
+      id: `synthese`,
+      titre: `Synthèse : l’homme est-il libre ou déterminé ?`,
+      resume: `Le plan de synthèse distribué en cours : tout le chapitre en une dissertation.`,
+      blocs: [
+        { key: `<b>Problématique</b> : l’homme est-il maître de ses choix, ou sa liberté n’est-elle qu’une illusion ? La conscience que nous avons de notre liberté suffit-elle à prouver que nous sommes maîtres de nos choix, ou notre liberté doit-elle être pensée autrement que comme une absence de déterminations ?` },
+        { h: `I. L’homme semble être un être libre` },
+        { ul: [
+          `<b>Descartes</b>, <i>Méditations métaphysiques</i> : l’homme possède un libre arbitre. La liberté d’indifférence manifeste la possibilité de choisir sans être déterminé par une raison particulière, mais c’est le plus bas degré de la liberté. La <b>volonté infinie</b> justifie cette position, car elle est saisie immédiatement par expérience intérieure (avec Dieu vérace pour valider cette expérience). Si Dieu n’existe pas, l’homme est-il encore libre ?`,
+          `<b>Sartre</b>, <i>L’existentialisme est un humanisme</i> : la conscience n’est pas une chose, elle n’a pas de dedans ; elle est intentionnalité, sortie hors de soi, projet. Elle n’est jamais réductible à ce qu’elle est déjà : elle se projette vers des possibilités et se dépasse constamment. L’homme se construit par ses choix et doit en assumer la responsabilité : « l’existence précède l’essence ». Pas de valeurs transcendantes : c’est un existentialisme athée.`
+        ]},
+        { p: `<b>Transition</b> : l’expérience du psychologue Libet, ou l’expérience intérieure d’une force qui nous pousse malgré nous.` },
+        { h: `II. L’homme est soumis à des déterminismes` },
+        { ul: [
+          `<b>Spinoza</b>, <i>Éthique</i> : les hommes se croient libres parce qu’ils ignorent les causes qui les déterminent. « L’homme n’est pas un empire dans un empire. »`,
+          `<b>Freud</b>, <i>Métapsychologie</i> : des forces inconscientes influencent nos comportements ; actes manqués, lapsus et rêves révèlent des processus inconscients.`,
+          `<b>Bourdieu</b>, <i>La Distinction</i> (1979) : le milieu social façonne nos dispositions et nos choix (l’habitus).`
+        ]},
+        { p: `<b>Transition</b> : le déterminisme ne doit pas être confondu avec le fatalisme, car il permet d’agir à partir de la compréhension des lois de la nature : la compréhension devient une nouvelle cause qui change la donne. Ne faut-il pas alors redéfinir la liberté ?` },
+        { h: `III. L’homme est libre à condition de comprendre ce que cela signifie` },
+        { ul: [
+          `<b>Spinoza</b>, <i>Éthique</i> : comprendre les causes qui nous déterminent permet de gagner en autonomie, de changer de régime mental par les idées adéquates, donc d’agir davantage que subir. La liberté devient un processus de libération progressive (importance des sciences humaines). Mais quelle liberté reste-t-il si la compréhension ne s’accompagne pas des moyens matériels de transformer les situations ?`,
+          `<b>Épictète</b>, <i>Manuel</i> : en dernier recours, la liberté consiste à distinguer ce qui dépend de nous de ce qui n’en dépend pas, afin de ne pas devenir esclave des événements extérieurs.`
+        ]},
+        { key: `<b>Conclusion</b> : la liberté ne consiste pas à faire tout ce que l’on désire, ni à échapper à toute détermination, mais à <b>comprendre ce qui nous détermine</b> afin de ne plus le subir aveuglément. Nous ne sommes probablement pas libres au sens d’êtres sans causes, mais nous pouvons conquérir une certaine <b>autonomie</b>. La liberté ne réside pas dans l’absence de nécessité, mais dans la manière dont l’homme apprend à vivre avec elle, à la comprendre et à agir en conséquence.` }
       ]
     }
   ],
@@ -902,7 +1000,17 @@ PHILO.chapitres = [
     [`Que répond Socrate à Calliclès ?`, `Celui qui multiplie ses désirs est un <b>tonneau percé</b> : esclave de ses manques, pas libre.`],
     [`Les trois sortes de désirs selon Épicure ?`, `Naturels et nécessaires (eau, philosopher) ; naturels non nécessaires (mets raffinés) ; ni naturels ni nécessaires (gloire, richesse).`],
     [`Aponie et ataraxie ?`, `<b>Aponie</b> : absence de douleur du corps.<br><b>Ataraxie</b> : absence de trouble de l’âme.`],
-    [`La liberté chez Kant ?`, `Indémontrable pour la <b>raison théorique</b> (nature déterminée), mais <b>postulat</b> de la raison pratique : « Tu dois, donc tu peux ».`]
+    [`La liberté chez Kant ?`, `Indémontrable pour la <b>raison théorique</b> (nature déterminée), mais <b>postulat</b> de la raison pratique : « Tu dois, donc tu peux ».`],
+    [`Qu’est-ce qu’un postulat chez Kant ?`, `Une hypothèse <b>théoriquement indémontrable</b> mais absolument nécessaire d’un point de vue pratique et moral.`],
+    [`Les trois postulats de la raison pratique ?`, `La <b>liberté</b> (libre arbitre), l’<b>immortalité de l’âme</b>, l’<b>existence de Dieu</b> (garant de la justice).`],
+    [`La liberté selon Spinoza, en une phrase ?`, `L’<b>activité rationnelle</b>, qui augmente notre puissance d’être, d’agir et de penser. « Il n’y a dans l’âme aucune volonté absolue ou libre. »`],
+    [`Qu’est-ce que le déterminisme ?`, `La thèse selon laquelle tout événement, y compris les actions humaines, résulte de <b>causes antérieures</b> qui le produisent nécessairement.`],
+    [`Déterminisme et fatalisme, même chose ?`, `Non : le déterminisme permet d’agir en comprenant les lois ; la compréhension devient une <b>nouvelle cause</b>. Le fatalisme dit qu’on ne peut rien y changer.`],
+    [`La citation de Marx sur la conscience ?`, `« Ce n’est pas la conscience des hommes qui détermine leur être, c’est inversement leur <b>être social</b> qui détermine leur conscience. »`],
+    [`Qu’est-ce que l’habitus (Bourdieu) ?`, `Des <b>dispositions durables</b> incorporées par la socialisation, qui orientent nos manières de penser, sentir et agir (<i>La Distinction</i>, 1979).`],
+    [`Le démon de Laplace ?`, `Une expérience de pensée : une intelligence qui connaîtrait toutes les causes prévoirait tout. Elle rapproche le déterminisme du <b>fatalisme</b>.`],
+    [`La liberté intérieure du stoïcisme ?`, `<b>Épictète</b> : distinguer ce qui dépend de nous de ce qui n’en dépend pas, pour ne pas être esclave des événements.`],
+    [`La conclusion de la synthèse « libre ou déterminé » ?`, `La liberté n’est ni faire tout ce qu’on désire ni échapper à toute cause : c’est <b>comprendre ce qui nous détermine</b> pour ne plus le subir, et conquérir une autonomie.`]
   ],
   quiz: [
     { q: `Pour Descartes, la volonté est…`, c: [`infinie`, `limitée`, `inexistante`, `soumise aux passions`], e: `Elle égale en amplitude la volonté divine ; c’est l’entendement qui est limité.` },
@@ -918,7 +1026,13 @@ PHILO.chapitres = [
     { q: `Celui qui multiplie ses désirs est comparé à…`, c: [`un tonneau percé`, `une pierre lancée`, `un taon`, `un théâtre`], e: `Socrate contre Calliclès, dans le Gorgias de Platon.` },
     { q: `Pour Épicure, la gloire et la richesse sont des désirs…`, c: [`ni naturels ni nécessaires`, `naturels et nécessaires`, `naturels et non nécessaires`, `divins`], e: `Boire de l’eau et philosopher sont naturels et nécessaires.` },
     { q: `L’ataraxie, c’est…`, c: [`l’absence de trouble dans l’âme`, `l’absence de douleur dans le corps`, `le plaisir maximal`, `la liberté d’indifférence`], e: `L’aponie concerne le corps.` },
-    { q: `Chez Kant, le libre arbitre est…`, c: [`un postulat de la raison pratique`, `démontré par la science`, `une pure illusion`, `réservé à Dieu`], e: `« Tu dois, donc tu peux. »` }
+    { q: `Chez Kant, le libre arbitre est…`, c: [`un postulat de la raison pratique`, `démontré par la science`, `une pure illusion`, `réservé à Dieu`], e: `« Tu dois, donc tu peux. »` },
+    { q: `Pour Kant, on ne peut connaître que…`, c: [`les phénomènes`, `Dieu`, `l’immortalité de l’âme`, `le libre arbitre`], e: `Les choses telles qu’elles nous apparaissent dans l’espace et le temps.` },
+    { q: `L’habitus est un concept de…`, c: [`Bourdieu`, `Freud`, `Spinoza`, `Kant`], e: `<i>La Distinction</i> (1979) : des dispositions durables incorporées par la socialisation.` },
+    { q: `« C’est leur être social qui détermine leur conscience » : qui ?`, c: [`Marx`, `Sartre`, `Descartes`, `Épictète`], e: `Un exemple de conception déterministe, avec Freud.` },
+    { q: `Le déterminisme se distingue du fatalisme car…`, c: [`comprendre les causes permet d’agir`, `il nie toute cause`, `il croit au destin`, `il refuse la science`], e: `La compréhension devient une nouvelle cause qui change la donne.` },
+    { q: `Le démon de Laplace rapproche le déterminisme…`, c: [`du fatalisme`, `du libre arbitre`, `de l’existentialisme`, `de la mauvaise foi`], e: `Une intelligence qui connaîtrait toutes les causes prévoirait tout l’avenir.` },
+    { q: `Pour Épictète, la liberté consiste à…`, c: [`distinguer ce qui dépend de nous de ce qui n’en dépend pas`, `satisfaire tous ses désirs`, `refuser toute loi`, `connaître toutes les causes`], e: `La liberté intérieure du stoïcisme, dans le <i>Manuel</i>.` }
   ]
 }
 
